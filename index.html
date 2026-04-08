@@ -12,23 +12,16 @@
 
     <!-- ============================================================
          AI COMPANION CONTAINER
-         - The Napster AI agent will be embedded inside this section.
-         - Remove the dashed border once the agent is embedded.
+         - Embed the Napster companion iframe inside this section.
+         - The container is horizontal/square shaped.
+         - Remove the dashed border once the companion is embedded.
          - Adjust --ai-companion-height in styles.css if needed.
          - Do NOT change the class names.
          ============================================================ -->
     <section class="ai-companion" aria-label="AI Companion">
       <div class="ai-companion__embed">
-        <!-- Napster AI companion embed goes here -->
+        <!-- Napster AI companion iframe goes here -->
       </div>
-    </section>
-
-    <!-- ============================================================
-         QUESTION / COPY AREA
-         - Change the text inside the <h1> to update the display copy.
-         ============================================================ -->
-    <section class="question-area" aria-label="Current Question">
-      <h1 class="question-area__text">What is the current state of the plant?</h1>
     </section>
 
     <!-- ============================================================
@@ -62,10 +55,11 @@
          ============================================================ -->
     <footer class="demo-footer">
       <div class="demo-footer__qr">
-        <img src="assets/placeholder-qr.svg" alt="QR Code">
+        <img src="assets/napster-qr.svg" alt="QR Code - napster.com/enterprise">
       </div>
       <div class="demo-footer__branding">
-        <img src="assets/napster-logo.svg" alt="Powered by Napster">
+        <span class="demo-footer__powered-by">Powered by</span>
+        <img src="assets/napster-logo.svg" alt="Napster">
       </div>
     </footer>
 
