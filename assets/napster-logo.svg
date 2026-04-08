@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48">
+  <text x="0" y="32" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="300" opacity="0.7">Powered by</text>
+  <circle cx="150" cy="24" r="14" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="146" cy="20" r="3" fill="#FFFFFF"/>
+  <circle cx="154" cy="20" r="3" fill="#FFFFFF"/>
+  <path d="M143 27 Q150 33 157 27" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="172" y="32" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="600">Napster</text>
+  <text x="271" y="32" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="600">.</text>
+</svg>

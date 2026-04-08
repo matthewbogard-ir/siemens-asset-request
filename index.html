@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Siemens Asset Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="demo-page">
+
+    <!-- ============================================================
+         AI COMPANION CONTAINER
+         - The Napster AI agent will be embedded inside this section.
+         - Remove the dashed border once the agent is embedded.
+         - Adjust --ai-companion-height in styles.css if needed.
+         - Do NOT change the class names.
+         ============================================================ -->
+    <section class="ai-companion" aria-label="AI Companion">
+      <div class="ai-companion__embed">
+        <!-- Napster AI companion embed goes here -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         QUESTION / COPY AREA
+         - Change the text inside the <h1> to update the display copy.
+         ============================================================ -->
+    <section class="question-area" aria-label="Current Question">
+      <h1 class="question-area__text">What is the current state of the plant?</h1>
+    </section>
+
+    <!-- ============================================================
+         MEDIA GRID
+         - Replace the <img> src attributes with your media files.
+         - To use video, swap <img> for <video src="..." autoplay muted loop>.
+         - The large slot is on the left, 3 thumbnails on the right.
+         - Do NOT change the class names (CSS depends on them).
+         ============================================================ -->
+    <section class="media-grid" aria-label="Media Content">
+      <div class="media-grid__main">
+        <img src="assets/placeholder-main.svg" alt="Primary media content">
+      </div>
+      <div class="media-grid__sidebar">
+        <div class="media-grid__thumb">
+          <img src="assets/placeholder-thumb-1.svg" alt="Media thumbnail 1">
+        </div>
+        <div class="media-grid__thumb">
+          <img src="assets/placeholder-thumb-2.svg" alt="Media thumbnail 2">
+        </div>
+        <div class="media-grid__thumb">
+          <img src="assets/placeholder-thumb-3.svg" alt="Media thumbnail 3">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FOOTER
+         - Replace QR code src with the final QR asset.
+         - Replace branding src with the final Napster logo.
+         ============================================================ -->
+    <footer class="demo-footer">
+      <div class="demo-footer__qr">
+        <img src="assets/placeholder-qr.svg" alt="QR Code">
+      </div>
+      <div class="demo-footer__branding">
+        <img src="assets/napster-logo.svg" alt="Powered by Napster">
+      </div>
+    </footer>
+
+  </main>
+</body>
+</html>
