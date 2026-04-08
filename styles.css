@@ -10,8 +10,8 @@
 /* --- Custom Properties (edit these to tune the look) --- */
 :root {
   /* Colors */
-  --color-bg-start: #2D1B69;
-  --color-bg-end: #1A0F3C;
+  --color-bg-start: #5B2D8E;
+  --color-bg-end: #1B0A2E;
   --color-text-primary: #FFFFFF;
   --color-text-secondary: #C4B5E3;
   --color-surface: rgba(255, 255, 255, 0.08);
@@ -31,7 +31,8 @@
   --font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
 
   /* AI Companion Container - adjust to match embed dimensions */
-  --ai-companion-height: 200px;
+  --ai-companion-height: 160px;
+  --ai-companion-max-width: 480px;
 }
 
 /* --- Reset --- */
@@ -64,10 +65,14 @@ body {
 /* --- AI Companion Container --- */
 .ai-companion {
   width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 .ai-companion__embed {
   min-height: var(--ai-companion-height);
+  width: 100%;
+  max-width: var(--ai-companion-max-width);
   background: var(--color-surface);
   border: 2px dashed var(--color-border);
   border-radius: 8px;
